@@ -1,0 +1,10 @@
+.home-search {
+    @include flex-center;
+    padding: $p-padding-top;
+    &-input {
+        @include input-search
+    }
+    &-placeholder{
+        color: $color-text-secondary;
+    }
+}

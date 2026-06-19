@@ -1,0 +1,9 @@
+.recommend {
+    &-recommend {
+        margin: $m-margin-top 0;
+        @include swiper-pic;
+        img{
+            object-fit: contain;
+        }
+    }
+}

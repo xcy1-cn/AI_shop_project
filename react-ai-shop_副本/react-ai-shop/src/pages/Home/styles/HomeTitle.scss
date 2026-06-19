@@ -1,0 +1,5 @@
+.home-title {
+    @include flex-center;
+    padding: $p-padding-top;
+    background-color: $color-white;
+}

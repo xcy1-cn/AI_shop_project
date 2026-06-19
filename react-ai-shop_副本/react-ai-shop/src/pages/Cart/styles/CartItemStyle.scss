@@ -1,0 +1,49 @@
+.cart-item {
+    @include flex-space-between;
+    @include item-card;
+    margin: $m-margin-top $m-margin-left;
+    padding: $p-padding-top;
+    // image
+    &-cover {
+        margin: 0 $m-margin-left;
+        width: 100px;
+        height: 100px;
+    }
+    // detail information
+    &-content{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-content: space-between;
+    }
+    // detail information --- goodName
+    &-title {
+        font-size: $font-size-md;
+        @include multi-ellipsis;
+    }
+    // detail information --- goodActions 
+    &-actions{
+        button {
+            @include button-normal
+        }
+    }
+    // detail information --- goodNum 
+    &-count {
+        margin: 0 $m-margin-left;
+        font-size: $font-size-md;
+    }
+    // detail information --- goodPrice
+    &-price {
+        font-size: $font-size-sm;
+        span {
+            font-size: $font-size-lg;
+            color: $color-danger;
+        }
+    }
+    // remove
+    &-remove {
+        height: 100%;
+        width: 40px;
+    }
+}
+

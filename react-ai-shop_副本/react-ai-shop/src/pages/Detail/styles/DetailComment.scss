@@ -1,0 +1,13 @@
+.comment-more{
+    margin: $m-margin-top;
+    @include flex-space-between;
+    .title {
+        font-weight: 800;
+    }
+    .more{
+        display: flex;
+        align-items: center;
+        font-size: $font-size-sm;
+        color: $color-text-secondary;
+    }
+}

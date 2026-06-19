@@ -1,0 +1,13 @@
+.cart-header {
+  // @include title-background;
+  &-title {
+    padding: $p-padding-bottom;
+    background-color: #fff;
+    @include flex-center
+  }
+  &-display {
+    padding: $p-padding-top ;
+    width: 100%;
+    @include flex-space-between
+  }
+}

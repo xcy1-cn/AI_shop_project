@@ -1,0 +1,10 @@
+.detail-title {
+    @include flex-center;
+    padding: $p-padding-top;
+    background-color: $color-white;
+
+    h2 {
+        flex: 1;
+        text-align: center;
+    }
+}

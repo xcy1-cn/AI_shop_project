@@ -1,0 +1,62 @@
+.action-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 120;
+    display: flex;
+    align-items: center;
+    height: 56px;
+    padding: 0 8px;
+    background-color: $color-white;
+    border-top: 1px solid $color-border;
+    box-sizing: border-box;
+
+    &-icon {
+        @include flex-direction-column;
+        position: relative;
+        width: 60px;
+        text-align: center;
+        font-size: $font-size-sm;
+        color: $color-text;
+    }
+
+    .badge {
+        position: absolute;
+        top: -8px;
+        right: 6px;
+        min-width: $font-size-md;
+        height: $font-size-md;
+        line-height: $font-size-md;
+        border-radius: 8px;
+        background-color: $color-danger;
+        color: $color-white;
+        font-size: $font-size-xs;
+        padding: 0 4px;
+        box-sizing: border-box;
+    }
+
+    &-btn {
+        flex: 1;
+        display: flex;
+        justify-content: space-around;
+        button {
+            width: 100px;
+            height: 38px;
+            border: none;
+            border-radius: $radius-exg;
+            color: #fff;
+            font-size: $font-size-md;
+            cursor: pointer;
+            margin-left: $m-margin-left;
+        }
+
+        .warning {
+            background-color: #ff9402;
+        }
+
+        .danger {
+            background-color: #fe560a;
+        }
+    }
+}

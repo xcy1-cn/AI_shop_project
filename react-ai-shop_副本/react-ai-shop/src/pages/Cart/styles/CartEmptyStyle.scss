@@ -1,0 +1,25 @@
+.cart-empty {
+  padding-top: 60px;
+  text-align: center;
+  font-size: 18px;
+  color: #808080;
+
+  img {
+    margin-bottom: 20px;
+    width: 120px;
+  }
+
+  div {
+    margin-bottom: 20px;
+  }
+
+  &__btn {
+    display: inline-block;
+    width: 160px;
+    line-height: 40px;
+    border-radius: 999px;
+    color: #fff;
+    text-decoration: none;
+    background: linear-gradient(to right, #ff6034, #ee0a24);
+  }
+}

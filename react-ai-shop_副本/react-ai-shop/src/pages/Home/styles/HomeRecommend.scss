@@ -1,0 +1,30 @@
+.home-recommend {
+    h3 {
+        margin-top: $m-margin-top;
+        margin-left: $m-margin-left;
+    }
+    &-types {
+        margin: $m-margin-top;
+        padding: $p-padding-top;
+        background-color: #fff;
+        border-radius: $radius-lg;
+
+        &-top {
+            margin-bottom: $m-margin-bottom;
+            @include flex-space-evenly
+        }
+
+        &-bottom {
+            @include flex-space-evenly
+        }
+    }
+
+    &-recommend {
+        margin: $m-margin-top 0;
+        @include swiper-pic
+    }
+}
+
+.icon {
+    @include icon-normal
+}

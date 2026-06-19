@@ -1,0 +1,8 @@
+.home-types{
+    h3 {
+        margin-left: $m-margin-left;
+    }
+    &-swiper{
+        @include swiper-pic;
+    }
+}

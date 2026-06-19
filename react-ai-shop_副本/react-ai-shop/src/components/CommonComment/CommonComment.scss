@@ -1,0 +1,42 @@
+.comment {
+    margin: $m-margin-top;
+    padding: $p-padding-top;
+    @include item-card;
+
+    &-card {
+        margin-bottom: $m-margin-bottom;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &-avatar {
+        margin-right: $m-margin-right;
+
+        img {
+            width: 50px;
+            height: 50px;
+            border-radius: 25px;
+        }
+    }
+
+    &-info {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        font-size: $font-size-md;
+        font-weight: 600;
+    }
+
+    &-username {
+        margin-right: $m-margin-right;
+    }
+
+    &-create-time {}
+
+    &-score {}
+
+    &-content {
+        font-size: $font-size-sm;
+    }
+}

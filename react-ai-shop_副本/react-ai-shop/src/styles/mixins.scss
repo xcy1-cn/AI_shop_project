@@ -1,0 +1,89 @@
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin flex-space-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+@mixin flex-direction-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@mixin flex-space-evenly {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+@mixin text-ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+@mixin multi-ellipsis($lines: 2) {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: $lines;
+  -webkit-box-orient: vertical;
+}
+
+// goodItem card UI
+@mixin item-card {
+  font-family: PingFang-Medium;
+  font-size: 20px;
+  font-weight: 400;
+  color: rgb(48, 49, 51);
+  background-color: rgb(255, 255, 255);
+  border: 0px none rgb(48, 49, 51);
+  border-radius: 8px;
+  border-color: rgb(48, 49, 51);
+  opacity: 1;
+  transition: all;
+}
+
+// normal button style w/h
+@mixin button-normal {
+  width: 20px;
+  height: 25px;
+}
+
+// input link to search page
+@mixin input-search {
+  width: 100%;
+  height: 30px;
+  line-height: 30px;
+  background-color: #fff;
+  border-radius: 12px;
+  text-align: center;
+}
+
+// ant-swiper --- min-height 184/ img 184
+@mixin swiper-pic {
+  min-height: 184px;
+  background-color: #fff;
+
+  .ant-carousel {
+    height: 184px;
+  }
+
+  img {
+    width: 100%;
+    height: 184px;
+    object-fit: cover;
+  }
+}
+
+// icon
+@mixin icon-normal {
+  img {
+    width: 40px;
+    height: 40px;
+  }
+}

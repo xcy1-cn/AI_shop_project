@@ -1,0 +1,37 @@
+.card {
+    @include flex-space-evenly;
+
+    img {
+        margin-right: $m-margin-right;
+        width: 100px;
+        height: 100px;
+    }
+
+    &-info {
+        flex: 1;
+        height: 100px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    &-title {
+        font-size: $font-size-md;
+        @include multi-ellipsis;
+    }
+
+    &-count {
+        text-align: end;
+    }
+
+    &-stock {
+        margin-top: 5px;
+    }
+
+    &-btn {
+        margin-top: 5px;
+        button {
+            @include button-normal
+        }
+    }
+}

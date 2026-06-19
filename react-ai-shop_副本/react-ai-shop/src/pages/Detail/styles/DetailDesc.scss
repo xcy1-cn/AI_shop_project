@@ -1,0 +1,41 @@
+.detail-desc {
+    margin: $m-margin-top 0 15%;
+
+    &-info {
+        padding: $p-padding-top;
+        margin: $m-margin-top;
+        @include item-card;
+    }
+
+    &-detail {
+        font-size: $font-size-md;
+        margin-top: $m-margin-top;
+        @include multi-ellipsis
+    }
+
+    &-bar {
+        margin-top: $m-margin-top;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .origin {
+        margin-right: $m-margin-right;
+        font-size: $font-size-sm;
+        color: $color-text-secondary;
+        text-decoration: line-through;
+    }
+
+    .now {
+        font-size: $font-size-md;
+        color: $color-danger;
+    }
+    .stock {
+        font-size: $font-size-sm;
+    }
+
+    h3{
+        margin: $m-margin-left;
+    }
+}
